@@ -1,0 +1,3 @@
+Don't store objects in arrays, store their key
+
+When rendering, have an "absolute position" of everything, and when drawing have that position scaled by the scale of the screen (maybe)
